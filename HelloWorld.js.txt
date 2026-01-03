@@ -1,0 +1,26 @@
+Program 1 --
+
+console.log("Hello World")
+
+Program 2 --
+
+let i; 
+const n=2;
+for(let i=1; i<=10; i++)
+{
+ console.log(i*n + "=")
+}
+
+Program 3 --
+
+function sum(a ,b){
+ return a + b;
+}
+
+
+...........
+notes ...... 
+for loop syntax -- for(let i=0; i<10; i++) -- range of for loop to keep in mind.
+how to assign variable in JavaScript
+
+
